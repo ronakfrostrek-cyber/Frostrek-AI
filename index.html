@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Services | Frostrek AI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="nav-logo">
+                    <svg class="logo-icon" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Snowflake Logo -->
+                        <g class="snowflake" transform="translate(100, 100)">
+                            <!-- Center circle -->
+                            <circle cx="0" cy="0" r="8" fill="#2C5F4F"/>
+                            
+                            <!-- Main branches -->
+                            <g class="branch" transform="rotate(0)">
+                                <line x1="0" y1="0" x2="0" y2="-70" stroke="#2C5F4F" stroke-width="6" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="-15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="-12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                            </g>
+                            <g class="branch" transform="rotate(60)">
+                                <line x1="0" y1="0" x2="0" y2="-70" stroke="#2C5F4F" stroke-width="6" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="-15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="-12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                            </g>
+                            <g class="branch" transform="rotate(120)">
+                                <line x1="0" y1="0" x2="0" y2="-70" stroke="#2C5F4F" stroke-width="6" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="-15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="-12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                            </g>
+                            <g class="branch" transform="rotate(180)">
+                                <line x1="0" y1="0" x2="0" y2="-70" stroke="#2C5F4F" stroke-width="6" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="-15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="-12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                            </g>
+                            <g class="branch" transform="rotate(240)">
+                                <line x1="0" y1="0" x2="0" y2="-70" stroke="#2C5F4F" stroke-width="6" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="-15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="-12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                            </g>
+                            <g class="branch" transform="rotate(300)">
+                                <line x1="0" y1="0" x2="0" y2="-70" stroke="#2C5F4F" stroke-width="6" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="-15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-50" x2="15" y2="-65" stroke="#2C5F4F" stroke-width="4" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="-12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="0" y1="-35" x2="12" y2="-47" stroke="#2C5F4F" stroke-width="3" stroke-linecap="round"/>
+                            </g>
+                        </g>
+                    </svg>
+                    <span class="logo-text">Frostrek AI</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#solutions" class="nav-link">Solutions</a></li>
+                    <li><a href="#industries" class="nav-link">Industries</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                </ul>
+                <a href="#contact" class="nav-cta">Talk to Experts</a>
+                <button class="mobile-menu-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title fade-in-up">Professional Services That Drive Business Excellence</h1>
+                <p class="hero-subtitle fade-in-up delay-1">Transform your enterprise with expert consulting, implementation, and support. Our team delivers tailored AI solutions that optimize operations and accelerate growth.</p>
+                <div class="hero-cta fade-in-up delay-2">
+                    <a href="#contact" class="btn btn-primary">Talk to Experts</a>
+                    <a href="#services" class="btn btn-secondary">View Services</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-by">
+        <div class="container">
+            <div class="trusted-by-title">Trusted by Leading Enterprises Worldwide</div>
+            <div class="trusted-logos">
+                <div class="trusted-logo">
+                    <svg viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="140" height="48" fill="#f0f0f0" rx="8"/>
+                        <text x="70" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#555" text-anchor="middle">TECHCORP</text>
+                    </svg>
+                </div>
+                <div class="trusted-logo">
+                    <svg viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="140" height="48" fill="#f0f0f0" rx="8"/>
+                        <circle cx="30" cy="24" r="10" fill="#555"/>
+                        <text x="50" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#555" text-anchor="start">INNOVATE</text>
+                    </svg>
+                </div>
+                <div class="trusted-logo">
+                    <svg viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="140" height="48" fill="#f0f0f0" rx="8"/>
+                        <polygon points="25,14 35,34 15,34" fill="#555"/>
+                        <text x="50" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#555" text-anchor="start">VERTEX</text>
+                    </svg>
+                </div>
+                <div class="trusted-logo">
+                    <svg viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="140" height="48" fill="#f0f0f0" rx="8"/>
+                        <rect x="20" y="18" width="12" height="12" fill="#555"/>
+                        <text x="40" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#555" text-anchor="start">NEXUS CO</text>
+                    </svg>
+                </div>
+                <div class="trusted-logo">
+                    <svg viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="140" height="48" fill="#f0f0f0" rx="8"/>
+                        <text x="70" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#555" text-anchor="middle">QUANTUM</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Comprehensive Service Offerings</h2>
+            <p class="section-subtitle scroll-reveal">We provide end-to-end professional services designed to meet the unique needs of your organization and industry.</p>
+            <div class="services-grid">
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="56" height="56" rx="8" fill="#f5f5f5"/>
+                            <path d="M18 20h20v2H18zm0 6h20v2H18zm0 6h14v2H18z" fill="#2C5F4F"/>
+                            <circle cx="15" cy="21" r="1.5" fill="#2C5F4F"/>
+                            <circle cx="15" cy="27" r="1.5" fill="#2C5F4F"/>
+                            <circle cx="15" cy="33" r="1.5" fill="#2C5F4F"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Strategic Consulting</h3>
+                    <p class="service-description">Expert guidance on AI strategy, digital transformation, and technology roadmaps tailored to your business objectives.</p>
+                </div>
+                <div class="service-card scroll-reveal delay-1">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="56" height="56" rx="8" fill="#f5f5f5"/>
+                            <circle cx="28" cy="28" r="10" fill="none" stroke="#2C5F4F" stroke-width="2"/>
+                            <path d="M28 18v10l6 6" fill="none" stroke="#2C5F4F" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Implementation Services</h3>
+                    <p class="service-description">Full-scale deployment and integration of Frostrek AI solutions with minimal disruption to your operations.</p>
+                </div>
+                <div class="service-card scroll-reveal delay-2">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="56" height="56" rx="8" fill="#f5f5f5"/>
+                            <rect x="18" y="20" width="20" height="16" rx="2" fill="none" stroke="#2C5F4F" stroke-width="2"/>
+                            <path d="M22 26h12M22 30h8" stroke="#2C5F4F" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="32" cy="22" r="4" fill="#2C5F4F"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Training & Enablement</h3>
+                    <p class="service-description">Comprehensive training programs to ensure your team maximizes the value of our platform and tools.</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="56" height="56" rx="8" fill="#f5f5f5"/>
+                            <path d="M20 28h6v8h-6zM30 22h6v14h-6z" fill="#2C5F4F"/>
+                            <path d="M18 36h20" stroke="#2C5F4F" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Custom Development</h3>
+                    <p class="service-description">Tailored solutions and integrations designed specifically for your unique business requirements.</p>
+                </div>
+                <div class="service-card scroll-reveal delay-1">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="56" height="56" rx="8" fill="#f5f5f5"/>
+                            <circle cx="28" cy="24" r="6" fill="none" stroke="#2C5F4F" stroke-width="2"/>
+                            <path d="M20 36c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="none" stroke="#2C5F4F" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Ongoing Support</h3>
+                    <p class="service-description">Dedicated support team providing continuous assistance, maintenance, and optimization services.</p>
+                </div>
+                <div class="service-card scroll-reveal delay-2">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="56" height="56" rx="8" fill="#f5f5f5"/>
+                            <path d="M18 32l6-8 4 4 8-10" fill="none" stroke="#2C5F4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="24" cy="24" r="1.5" fill="#2C5F4F"/>
+                            <circle cx="28" cy="28" r="1.5" fill="#2C5F4F"/>
+                            <circle cx="36" cy="18" r="1.5" fill="#2C5F4F"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Analytics & Optimization</h3>
+                    <p class="service-description">Data-driven insights and performance optimization to continuously improve your AI operations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Sections -->
+    <section class="feature-section" id="solutions">
+        <div class="container">
+            <div class="feature-content">
+                <div class="feature-text scroll-reveal">
+                    <h2>Stay on top of projects, tasks and deadlines with ease</h2>
+                    <p>Effortlessly manage multiple clients and projects with real-time project tracking, task management, and automated deadline reminders. Track billable hours, streamline workflows, and ensure your team stays aligned for optimal productivity.</p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-image scroll-reveal delay-1">
+                    <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="600" height="400" fill="#ffffff" rx="12"/>
+                        <!-- Header -->
+                        <circle cx="20" cy="20" r="4" fill="#ff5f56"/>
+                        <circle cx="35" cy="20" r="4" fill="#ffbd2e"/>
+                        <circle cx="50" cy="20" r="4" fill="#27c93f"/>
+                        <line x1="0" y1="40" x2="600" y2="40" stroke="#e5e5e5" stroke-width="1"/>
+                        
+                        <!-- Sidebar -->
+                        <rect x="20" y="60" width="150" height="320" fill="#f5f5f5" rx="8"/>
+                        <rect x="35" y="75" width="30" height="8" fill="#a3a3a3" rx="4"/>
+                        <rect x="35" y="95" width="80" height="6" fill="#d4d4d4" rx="3"/>
+                        <rect x="35" y="110" width="80" height="6" fill="#d4d4d4" rx="3"/>
+                        <rect x="35" y="125" width="80" height="6" fill="#d4d4d4" rx="3"/>
+                        
+                        <!-- Main Content Area -->
+                        <!-- Project Cards -->
+                        <rect x="190" y="60" width="380" height="80" fill="#fafafa" rx="8" stroke="#e5e5e5" stroke-width="1"/>
+                        <circle cx="210" cy="90" r="8" fill="#2C5F4F"/>
+                        <rect x="230" y="78" width="120" height="8" fill="#737373" rx="4"/>
+                        <rect x="230" y="95" width="180" height="6" fill="#a3a3a3" rx="3"/>
+                        <rect x="230" y="108" width="80" height="6" fill="#a3a3a3" rx="3"/>
+                        <rect x="520" y="85" width="40" height="20" fill="#2C5F4F" rx="4"/>
+                        
+                        <rect x="190" y="155" width="380" height="80" fill="#fafafa" rx="8" stroke="#e5e5e5" stroke-width="1"/>
+                        <circle cx="210" cy="185" r="8" fill="#525252"/>
+                        <rect x="230" y="173" width="100" height="8" fill="#737373" rx="4"/>
+                        <rect x="230" y="190" width="200" height="6" fill="#a3a3a3" rx="3"/>
+                        <rect x="230" y="203" width="90" height="6" fill="#a3a3a3" rx="3"/>
+                        <rect x="520" y="180" width="40" height="20" fill="#d4d4d4" rx="4"/>
+                        
+                        <rect x="190" y="250" width="380" height="80" fill="#fafafa" rx="8" stroke="#e5e5e5" stroke-width="1"/>
+                        <circle cx="210" cy="280" r="8" fill="#2C5F4F"/>
+                        <rect x="230" y="268" width="140" height="8" fill="#737373" rx="4"/>
+                        <rect x="230" y="285" width="160" height="6" fill="#a3a3a3" rx="3"/>
+                        <rect x="230" y="298" width="100" height="6" fill="#a3a3a3" rx="3"/>
+                        <rect x="520" y="275" width="40" height="20" fill="#2C5F4F" rx="4"/>
+                        
+                        <!-- Stats at bottom -->
+                        <rect x="190" y="345" width="115" height="35" fill="#f5f5f5" rx="6"/>
+                        <rect x="210" y="355" width="40" height="5" fill="#a3a3a3" rx="2.5"/>
+                        <rect x="210" y="365" width="60" height="7" fill="#404040" rx="3.5"/>
+                        
+                        <rect x="320" y="345" width="115" height="35" fill="#f5f5f5" rx="6"/>
+                        <rect x="340" y="355" width="40" height="5" fill="#a3a3a3" rx="2.5"/>
+                        <rect x="340" y="365" width="60" height="7" fill="#404040" rx="3.5"/>
+                        
+                        <rect x="450" y="345" width="120" height="35" fill="#f5f5f5" rx="6"/>
+                        <rect x="470" y="355" width="40" height="5" fill="#a3a3a3" rx="2.5"/>
+                        <rect x="470" y="365" width="60" height="7" fill="#404040" rx="3.5"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="feature-section alt-bg">
+        <div class="container">
+            <div class="feature-content reverse">
+                <div class="feature-text scroll-reveal">
+                    <h2>Seamless client and case management</h2>
+                    <p>Enhance client interactions and case management with a centralized database for client records, case histories, and document storage. Frostrek AI ensures smooth collaboration, organized data, and seamless communication across your team.</p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-image scroll-reveal delay-1">
+                    <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="600" height="400" fill="#ffffff" rx="12"/>
+                        <!-- Header -->
+                        <circle cx="20" cy="20" r="4" fill="#ff5f56"/>
+                        <circle cx="35" cy="20" r="4" fill="#ffbd2e"/>
+                        <circle cx="50" cy="20" r="4" fill="#27c93f"/>
+                        <line x1="0" y1="40" x2="600" y2="40" stroke="#e5e5e5" stroke-width="1"/>
+                        
+                        <!-- Search bar -->
+                        <rect x="20" y="60" width="300" height="35" fill="#f5f5f5" rx="8"/>
+                        <circle cx="40" cy="77.5" r="6" fill="#a3a3a3"/>
+                        <rect x="55" y="72" width="100" height="6" fill="#d4d4d4" rx="3"/>
+                        
+                        <!-- Filter buttons -->
+                        <rect x="340" y="65" width="70" height="25" fill="#2C5F4F" rx="6"/>
+                        <rect x="420" y="65" width="70" height="25" fill="#f5f5f5" rx="6"/>
+                        <rect x="500" y="65" width="70" height="25" fill="#f5f5f5" rx="6"/>
+                        
+                        <!-- Client List -->
+                        <g class="client-item">
+                            <rect x="20" y="115" width="560" height="50" fill="#fafafa" rx="8"/>
+                            <circle cx="45" cy="140" r="15" fill="#2C5F4F"/>
+                            <rect x="75" y="130" width="100" height="7" fill="#404040" rx="3.5"/>
+                            <rect x="75" y="143" width="140" height="5" fill="#a3a3a3" rx="2.5"/>
+                            <rect x="500" y="130" width="60" height="20" fill="#27c93f" rx="10"/>
+                        </g>
+                        
+                        <g class="client-item">
+                            <rect x="20" y="175" width="560" height="50" fill="#fafafa" rx="8"/>
+                            <circle cx="45" cy="200" r="15" fill="#525252"/>
+                            <rect x="75" y="190" width="120" height="7" fill="#404040" rx="3.5"/>
+                            <rect x="75" y="203" width="160" height="5" fill="#a3a3a3" rx="2.5"/>
+                            <rect x="500" y="190" width="60" height="20" fill="#ffbd2e" rx="10"/>
+                        </g>
+                        
+                        <g class="client-item">
+                            <rect x="20" y="235" width="560" height="50" fill="#fafafa" rx="8"/>
+                            <circle cx="45" cy="260" r="15" fill="#737373"/>
+                            <rect x="75" y="250" width="90" height="7" fill="#404040" rx="3.5"/>
+                            <rect x="75" y="263" width="130" height="5" fill="#a3a3a3" rx="2.5"/>
+                            <rect x="500" y="250" width="60" height="20" fill="#27c93f" rx="10"/>
+                        </g>
+                        
+                        <g class="client-item">
+                            <rect x="20" y="295" width="560" height="50" fill="#fafafa" rx="8"/>
+                            <circle cx="45" cy="320" r="15" fill="#2C5F4F"/>
+                            <rect x="75" y="310" width="110" height="7" fill="#404040" rx="3.5"/>
+                            <rect x="75" y="323" width="150" height="5" fill="#a3a3a3" rx="2.5"/>
+                            <rect x="500" y="310" width="60" height="20" fill="#d4d4d4" rx="10"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="feature-section">
+        <div class="container">
+            <div class="feature-content">
+                <div class="feature-text scroll-reveal">
+                    <h2>Automated invoicing and hassle-free payment tracking</h2>
+                    <p>Ensure timely payments and effortless financial management with automated invoicing, payment tracking, and overdue reminders. Support for multi-currency billing, retainer invoicing, and tax compliance streamlines your accounting processes.</p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-image scroll-reveal delay-1">
+                    <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="600" height="400" fill="#ffffff" rx="12"/>
+                        <!-- Header -->
+                        <circle cx="20" cy="20" r="4" fill="#ff5f56"/>
+                        <circle cx="35" cy="20" r="4" fill="#ffbd2e"/>
+                        <circle cx="50" cy="20" r="4" fill="#27c93f"/>
+                        <line x1="0" y1="40" x2="600" y2="40" stroke="#e5e5e5" stroke-width="1"/>
+                        
+                        <!-- Invoice header -->
+                        <rect x="40" y="70" width="100" height="10" fill="#404040" rx="5"/>
+                        <rect x="40" y="90" width="150" height="6" fill="#a3a3a3" rx="3"/>
+                        <rect x="40" y="102" width="120" height="6" fill="#a
